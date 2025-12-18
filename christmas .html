@@ -1,0 +1,423 @@
+<style>
+  .ivr-panel {
+    animation: fade 1.4s;
+  }
+
+  .ivr-padding-list {
+    padding-bottom: 20px;
+  }
+
+  .ivr-main-container-v3-home {
+    display: flex;
+    direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1280px;
+    margin: 0 auto;
+    align-items: center;
+  }
+
+  .ivr-accordion {
+    background-color: transparent;
+    color: #444;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 20px;
+    transition: 0.4s ease;
+    padding: 0;
+  }
+
+  .ivr-active,
+  .ivr-accordion:hover {
+    background-color: transparent;
+  }
+
+  .ivr-panel {
+    display: none;
+    background-color: transparent;
+    overflow: hidden;
+    transition: 0.6s ease;
+  }
+
+  .ivr-panel.show {
+    display: block;
+  }
+
+  .ivr-accordion div.flex-heading > .ivr-first-h2 {
+    color: #ced6dc !important;
+  }
+
+  .ivr-first-h4 {
+    margin: 0px;
+  }
+
+  .ivr-first-h5 {
+    color: #24282e;
+    margin: 0;
+  }
+
+  .ivr-image-container > .ivr-image-css {
+    width: 737px;
+    animation: fade 1.4s;
+    opacity: 1;
+  }
+
+  .ivr-single-accordion {
+    border-bottom: 1px solid #e8e8e8 !important;
+    display: grid;
+    gap: 8px;
+  }
+
+  @media (max-width: 1023px) {
+    .ivr-single-accordion:hover button.ivr-accordion h4 {
+      color: #1e1e1e !important;
+    }
+
+    .ivr-single-accordion:hover button.ivr-accordion.ivr-active {
+      padding: 20px 0 0px;
+    }
+
+    .ivr-single-accordion:hover button.ivr-accordion {
+      padding: 20px 0;
+    }
+
+    button.ivr-accordion {
+      padding: 20px 0;
+    }
+
+    button.ivr-accordion.ivr-active {
+      padding: 20px 0 0px;
+    }
+
+    .ivr-web-image-show {
+      display: none;
+    }
+
+    .ivr-image-container {
+      width: 45%;
+      text-align: right;
+    }
+
+    .ivr-accordion-container {
+      width: 100%;
+    }
+
+    .ivr-image-css-tabmobile {
+      max-width: 100%;
+      align-items: center;
+    }
+
+    .ivr-image-container-tabmobile {
+      padding-bottom: 20px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .ivr-arrow-v-three {
+      display: none;
+    }
+  }
+
+  @media (max-width: 767px) {
+    button.ivr-accordion {
+      display: flex;
+      justify-content: space-between;
+    }
+    .ivr-accordion.ivr-active img.ivr-arrow-v-three {
+      transform: rotate(90deg);
+    }
+  }
+
+  @media (min-width: 1025px) {
+    button.ivr-accordion {
+      padding: 24px 0;
+    }
+
+    button.ivr-accordion.ivr-active {
+      padding: 24px 0 0;
+    }
+
+    .ivr-main-container-v3-home {
+      height: 415px;
+    }
+
+    .ivr-single-accordion:hover button.ivr-accordion h4 {
+      color: #80e142 !important;
+    }
+
+    .ivr-single-accordion:hover button.ivr-accordion.ivr-active {
+      padding: 24px 0 0px;
+    }
+
+    .ivr-accordion-container {
+      width: 40.6% !important;
+      margin-right: 24px;
+    }
+
+    .ivr-tabmobile-image-show {
+      display: none !important;
+    }
+  }
+
+  .ivr-single-accordion:hover button.ivr-accordion.ivr-active h4 {
+    color: #1e1e1e !important;
+  }
+</style>
+
+<div class="ivr-main-container-v3-home">
+  <div class="ivr-accordion-container">
+    <div class="ivr-single-accordion">
+      <button class="ivr-accordion ivr-active">
+        <h4 class="ivr-first-h4">Call Recording</h4>
+        <img
+          class="ivr-arrow-v-three"
+          src="https://dialaxy.com/wp-content/uploads/2025/12/arrow-v3-update.png"
+          alt=""
+        />
+      </button>
+      <div class="ivr-panel show">
+        <div class="ivr-padding-list">
+          <p class="paragraph-mainpageV3-medium">
+            Along with IVR Navigation, improve call quality and business
+            accountability with advanced call recording tools. You can easily
+            capture, store, and analyze every customer interaction smoothly.
+          </p>
+        </div>
+
+        <div class="ivr-image-container-tabmobile ivr-tabmobile-image-show">
+          <img
+            class="ivr-image-css-tabmobile"
+            src="/wp-content/uploads/2025/12/Call-Recording-V3.webp"
+            alt="Section Image"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="ivr-single-accordion">
+      <button class="ivr-accordion">
+        <h4 class="ivr-first-h4">Intelligent Call Routing</h4>
+        <img
+          class="ivr-arrow-v-three"
+          src="https://dialaxy.com/wp-content/uploads/2025/12/arrow-v3-update.png"
+          alt=""
+        />
+      </button>
+      <div class="ivr-panel">
+        <div class="ivr-padding-list">
+          <p class="paragraph-mainpageV3-medium">
+            Boost efficiency with AI-powered call routing that directs every
+            caller to the right agent or department based on rules, skills, and
+            real-time availability.
+          </p>
+        </div>
+        <div class="ivr-image-container-tabmobile ivr-tabmobile-image-show">
+          <img
+            class="ivr-image-css-tabmobile"
+            src="/wp-content/uploads/2025/12/Intelligent-Call-Routing-v3.webp"
+            alt="Section Image"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="ivr-single-accordion">
+      <button class="ivr-accordion">
+        <h4 class="ivr-first-h4">Customized IVR Flow</h4>
+        <img
+          class="ivr-arrow-v-three"
+          src="https://dialaxy.com/wp-content/uploads/2025/12/arrow-v3-update.png"
+          alt=""
+        />
+      </button>
+      <div class="ivr-panel">
+        <div class="ivr-padding-list">
+          <p class="paragraph-mainpageV3-medium">
+            Deliver smoother customer journeys using personalized IVR menus that
+            automate responses, reduce wait times, and encourage customer
+            engagement effortlessly.
+          </p>
+        </div>
+        <div class="ivr-image-container-tabmobile ivr-tabmobile-image-show">
+          <img
+            class="ivr-image-css-tabmobile"
+            src="/wp-content/uploads/2025/12/Customized-IVR-Flow-V3.webp"
+            alt="Section Image"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="ivr-single-accordion">
+      <button class="ivr-accordion">
+        <h4 class="ivr-first-h4">Customized Solutions</h4>
+        <img
+          class="ivr-arrow-v-three"
+          src="https://dialaxy.com/wp-content/uploads/2025/12/arrow-v3-update.png"
+          alt=""
+        />
+      </button>
+      <div class="ivr-panel">
+        <div class="ivr-padding-list">
+          <p class="paragraph-mainpageV3-medium">
+            Empower your organization with customized communication solutions
+            designed to match your operational workflows, enhance flexibility,
+            and maximize customer satisfaction.
+          </p>
+        </div>
+        <div class="ivr-image-container-tabmobile ivr-tabmobile-image-show">
+          <img
+            class="ivr-image-css-tabmobile"
+            src="/wp-content/uploads/2025/12/Customized-Solutions-v3.webp"
+            alt="Section Image"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ivr-image-container ivr-web-image-show">
+    <img
+      class="ivr-image-css"
+      id="ivr-accordion-image"
+      src="/wp-content/uploads/2025/12/Call-Recording-V3.webp"
+      alt="Section Image"
+    />
+  </div>
+</div>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  var ivrAcc = document.getElementsByClassName("ivr-accordion");
+  var ivrPanels = document.getElementsByClassName("ivr-panel");
+  var ivrImg = document.getElementById("ivr-accordion-image");
+
+  var ivrImages = [
+    "/wp-content/uploads/2025/12/Call-Recording-V3.webp",
+    "/wp-content/uploads/2025/12/Intelligent-Call-Routing-v3.webp",
+    "/wp-content/uploads/2025/12/Customized-IVR-Flow-V3.webp",
+    "/wp-content/uploads/2025/12/Customized-Solutions-v3.webp",
+  ];
+
+  // Animate accordion buttons on scroll
+  gsap.utils.toArray(".ivr-accordion").forEach((item, i) => {
+    gsap.from(item, {
+      scrollTrigger: { trigger: item, start: "top 90%" },
+      opacity: 0,
+      x: -50,
+      duration: 0.6,
+      delay: i * 0.1,
+      ease: "power2.out",
+    });
+  });
+
+  // Initialize panels
+  for (var i = 0; i < ivrAcc.length; i++) {
+    if (ivrAcc[i].classList.contains("ivr-active")) {
+      var ivrArrow = ivrAcc[i].querySelector("img.ivr-arrow-v-three");
+      if (ivrArrow) ivrArrow.style.transform = "rotate(90deg)";
+      ivrPanels[i].style.display = "block";
+    }
+  }
+
+  // Accordion click with GSAP animation
+  for (var i = 0; i < ivrAcc.length; i++) {
+    ivrAcc[i].addEventListener("click", function () {
+      for (var j = 0; j < ivrPanels.length; j++) {
+        if (ivrPanels[j].style.display === "block") {
+          // Animate panel closing
+          gsap.to(ivrPanels[j], {
+            height: 0,
+            opacity: 0,
+            duration: 0.3,
+            ease: "power2.in",
+            onComplete: () => {
+              ivrPanels[j].style.display = "none";
+            },
+          });
+        }
+        ivrAcc[j].classList.remove("ivr-active");
+        var ivrArrow = ivrAcc[j].querySelector("img.ivr-arrow-v-three");
+        if (ivrArrow) ivrArrow.style.transform = "rotate(0deg)";
+      }
+
+      this.classList.add("ivr-active");
+      var ivrPanel = this.nextElementSibling;
+      ivrPanel.style.display = "block";
+
+      // Animate panel opening
+      gsap.fromTo(
+        ivrPanel,
+        { opacity: 0, height: 0 },
+        { opacity: 1, height: "auto", duration: 0.5, ease: "power2.out" }
+      );
+
+      var ivrArrow = this.querySelector("img.ivr-arrow-v-three");
+      if (ivrArrow) ivrArrow.style.transform = "rotate(90deg)";
+
+      var ivrIndex = Array.prototype.indexOf.call(ivrAcc, this);
+
+      // Animate main image
+      gsap
+        .timeline()
+        .to(ivrImg, {
+          opacity: 0,
+          scale: 0.95,
+          duration: 0.5,
+          ease: "power2.in",
+          onComplete: () => {
+            ivrImg.src = ivrImages[ivrIndex];
+          },
+        })
+        .to(ivrImg, {
+          opacity: 1,
+          scale: 1,
+          duration: 1.2,
+          ease: "power2.out",
+        });
+    });
+  }
+
+  // Auto-advance function
+  var ivrCurrentIndex = 0;
+  function ivrShowNextAccordion() {
+    if (ivrAutoNavigate) {
+      ivrAcc[ivrCurrentIndex].classList.add("ivr-active");
+      ivrPanels[ivrCurrentIndex].style.display = "block";
+
+      // Animate panel opening
+      gsap.fromTo(
+        ivrPanels[ivrCurrentIndex],
+        { opacity: 0, height: 0 },
+        { opacity: 1, height: "auto", duration: 0.5, ease: "power2.out" }
+      );
+
+      // Animate main image
+      gsap
+        .timeline()
+        .to(ivrImg, {
+          opacity: 0,
+          scale: 0.95,
+          duration: 0.3,
+          ease: "power2.in",
+          onComplete: () => {
+            ivrImg.src = ivrImages[ivrCurrentIndex];
+          },
+        })
+        .to(ivrImg, {
+          opacity: 1,
+          scale: 1,
+          duration: 0.5,
+          ease: "power2.out",
+        });
+
+      ivrCurrentIndex = (ivrCurrentIndex + 1) % ivrAcc.length;
+    }
+  }
+
+  // ivrInterval = setInterval(ivrShowNextAccordion, 3000);
+</script>
